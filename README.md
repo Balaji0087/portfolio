@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon-192.png" alt="S. Balaji avatar" width="110" />
+<img src="public/assets/icon-192.png" alt="S. Balaji avatar" width="110" />
 
 # S. Balaji · Portfolio
 
@@ -13,7 +13,7 @@ Demand Forecasting · AI Assistant · Full-Stack Web Development
 [![GitHub](https://img.shields.io/badge/GitHub-Balaji0087-1d1f20?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balaji0087)
 [![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balajihari0345@gmail.com)
 
-<img src="assets/og-image.png" alt="Portfolio preview" width="760" />
+<img src="public/assets/og-image.png" alt="Portfolio preview" width="760" />
 
 </div>
 
@@ -62,7 +62,7 @@ Worked on a demand forecasting solution using historical data, contributed to an
 
 ## ✨ About This Portfolio Site
 
-A fast, dependency-free single-page portfolio built with **HTML, CSS and vanilla JavaScript**.
+A fast single-page portfolio built with **React** and **Vite**.
 
 - 🎨 Custom SVG developer character with blink & nod animations
 - 🎬 Load-in sequence, scroll-reveal cards, parallax hero and scroll progress bar
@@ -75,31 +75,31 @@ A fast, dependency-free single-page portfolio built with **HTML, CSS and vanilla
 
 ```
 portfolio/
-├── index.html          # Page content + SEO tags
-├── style.css           # Styles, animations, responsive rules
-├── script.js           # Typing effect, scroll reveal, parallax, tilt
-├── favicon.ico
-├── robots.txt
-├── sitemap.xml
-├── site.webmanifest
-└── assets/
-    ├── favicon.svg, icon-192.png, icon-512.png, apple-touch-icon.png
-    ├── og-image.png    # Social share preview
-    └── S_Balaji_Resume.pdf
+├── index.html          # HTML shell + SEO tags
+├── src/
+│   ├── main.jsx        # Entry point
+│   ├── App.jsx         # Page layout
+│   ├── style.css       # Styles, animations, responsive rules
+│   ├── components/     # TopBar, Hero, Avatar, About, Experience, Works, Contact, Dock, ProgressBar
+│   └── hooks/          # Typing effect, scroll reveal, active section, scroll frame
+├── public/             # favicon, robots.txt, sitemap.xml, web manifest, assets/ (icons, resume)
+├── netlify.toml        # Netlify build settings
+└── vite.config.js
 ```
 
 ### ▶️ Run Locally
 
-No build step needed. Just open `index.html` in a browser, or serve the folder:
-
 ```bash
-npx serve .
+npm install
+npm run dev
 ```
+
+Production build: `npm run build` (output in `dist/`).
 
 ### 🌐 Deploy
 
-Drag the folder onto [Netlify Drop](https://app.netlify.com/drop) or enable **GitHub Pages** for this repo.
-If the site URL differs from `https://s-balaji.netlify.app/`, update it in `index.html`, `robots.txt` and `sitemap.xml`.
+Connect this repo to Netlify (`netlify.toml` has the build settings), or run `npm run build` and drag the `dist` folder onto [Netlify Drop](https://app.netlify.com/drop).
+If the site URL differs from `https://s-balaji.netlify.app/`, update it in `index.html`, `public/robots.txt` and `public/sitemap.xml`.
 
 ---
 
