@@ -3,7 +3,7 @@ export default function About() {
     <section id="about" className="section">
       <h2 className="title reveal">About Me</h2>
       <p className="lead reveal">
-        Hi! I'm <strong>Balaji</strong>, an <strong>Associate Software Engineer at HiView AI Technologies LLP</strong>{" "}
+        Hi! I'm <strong>Balaji</strong>, a <strong>Full Stack Software Engineer</strong>{" "}
         and an MCA graduate from Ayya Nadar Janaki Ammal College, Sivakasi. I work on product{" "}
         <strong>demand forecasting</strong>, an <strong>AI assistant</strong> that brings forecast information to users,
         and the <strong>Snowflake</strong> cloud data platform. Alongside that, I build full-stack applications with
