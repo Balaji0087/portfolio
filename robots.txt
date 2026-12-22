@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://s-balaji-portfolio.netlify.app/sitemap.xml
+Sitemap: https://s-balaji.netlify.app/sitemap.xml

@@ -8,7 +8,7 @@
 
 Demand Forecasting · AI Assistant · Full-Stack Web Development
 
-[![Live Site](https://img.shields.io/badge/Live-Portfolio-5c45fd?style=for-the-badge&logo=netlify&logoColor=white)](https://s-balaji-portfolio.netlify.app/)
+[![Live Site](https://img.shields.io/badge/Live-Portfolio-5c45fd?style=for-the-badge&logo=netlify&logoColor=white)](https://s-balaji.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Balaji%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balaji-s-a36324268)
 [![GitHub](https://img.shields.io/badge/GitHub-Balaji0087-1d1f20?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balaji0087)
 [![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balajihari0345@gmail.com)
@@ -99,7 +99,7 @@ npx serve .
 ### 🌐 Deploy
 
 Drag the folder onto [Netlify Drop](https://app.netlify.com/drop) or enable **GitHub Pages** for this repo.
-If the site URL differs from `https://s-balaji-portfolio.netlify.app/`, update it in `index.html`, `robots.txt` and `sitemap.xml`.
+If the site URL differs from `https://s-balaji.netlify.app/`, update it in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ---
 
