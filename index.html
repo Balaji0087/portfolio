@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--
+    SEO: SITE_URL below is https://s-balaji-portfolio.netlify.app/
+    If you deploy to a different address, find & replace that URL in this file,
+    robots.txt and sitemap.xml.
+  -->
+  <title>S. Balaji | Associate Software Engineer – Python, MERN Stack &amp; Snowflake Developer</title>
+  <meta name="description" content="S. Balaji is an Associate Software Engineer at HiView AI Technologies working on demand forecasting, AI assistants and Snowflake, and a full-stack Python &amp; MERN developer from Sivakasi, Tamil Nadu." />
+  <meta name="keywords" content="S Balaji, Balaji S, S. Balaji portfolio, Balaji software engineer, Balaji Sivakasi, Balaji0087, Associate Software Engineer, Software Developer, Full Stack Developer, MERN Stack Developer, Python Developer, React Developer, Flask Developer, Node.js Developer, Express.js, Spring Boot, Java Developer, Snowflake, Demand Forecasting, AI Assistant, Machine Learning, YOLOv5, MongoDB, MySQL, Firebase, HiView AI Technologies, MCA graduate, Ayya Nadar Janaki Ammal College, Sivakasi, Tamil Nadu, India, web developer portfolio" />
+  <meta name="author" content="S. Balaji" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#5c45fd" />
+  <meta name="geo.region" content="IN-TN" />
+  <meta name="geo.placename" content="Sivakasi" />
+  <link rel="canonical" href="https://s-balaji-portfolio.netlify.app/" />
+
+  <!-- Icons (the character) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Open Graph (LinkedIn, WhatsApp, Facebook previews) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="S. Balaji Portfolio" />
+  <meta property="og:title" content="S. Balaji | Associate Software Engineer – Python, MERN &amp; Snowflake" />
+  <meta property="og:description" content="Demand forecasting, AI assistant and Snowflake work at HiView AI, plus full-stack MERN and Python projects." />
+  <meta property="og:url" content="https://s-balaji-portfolio.netlify.app/" />
+  <meta property="og:image" content="https://s-balaji-portfolio.netlify.app/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="S. Balaji – Associate Software Engineer portfolio card" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="profile:first_name" content="Balaji" />
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="S. Balaji | Associate Software Engineer" />
+  <meta name="twitter:description" content="Python, MERN stack &amp; Snowflake developer working on demand forecasting and AI assistants." />
+  <meta name="twitter:image" content="https://s-balaji-portfolio.netlify.app/assets/og-image.png" />
+
+  <!-- Structured data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://s-balaji-portfolio.netlify.app/#person",
+        "name": "S. Balaji",
+        "alternateName": ["Balaji S", "Balaji"],
+        "jobTitle": "Associate Software Engineer",
+        "url": "https://s-balaji-portfolio.netlify.app/",
+        "image": "https://s-balaji-portfolio.netlify.app/assets/icon-512.png",
+        "email": "mailto:balajihari0345@gmail.com",
+        "worksFor": { "@type": "Organization", "name": "HiView AI Technologies LLP" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ayya Nadar Janaki Ammal College", "address": "Sivakasi, Tamil Nadu, India" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Sivakasi", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+        "knowsAbout": ["Python", "Java", "JavaScript", "ReactJS", "Node.js", "ExpressJS", "Flask", "Spring Boot", "MongoDB", "MySQL", "Snowflake", "Google Firebase", "Demand Forecasting", "AI Assistant", "YOLOv5", "MERN Stack"],
+        "knowsLanguage": ["Tamil", "English"],
+        "sameAs": ["https://github.com/Balaji0087", "https://www.linkedin.com/in/balaji-s-a36324268"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://s-balaji-portfolio.netlify.app/#website",
+        "url": "https://s-balaji-portfolio.netlify.app/",
+        "name": "S. Balaji Portfolio",
+        "inLanguage": "en",
+        "author": { "@id": "https://s-balaji-portfolio.netlify.app/#person" }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+  <!-- ===== Top bar ===== -->
+  <header class="topbar">
+    <a href="#home" class="logo">PORTFOLIO</a>
+    <nav class="top-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn-outline" href="https://github.com/Balaji0087" target="_blank" rel="noopener" aria-label="GitHub profile">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+      <span class="gh-label">Github</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ===== Home ===== -->
+    <section id="home" class="hero">
+      <h1 class="hero-name">S. Balaji</h1>
+      <h2 class="hero-role"><span id="typed">Associate Software Engineer</span><span class="caret">|</span></h2>
+      <p class="hero-text">
+        MCA graduate building demand forecasting solutions, AI assistants and full-stack web apps
+        with Python, the MERN stack and Snowflake.
+      </p>
+
+      <div class="arch-wrap">
+        <div class="arch">
+          <div class="arch-glow"></div>
+          <span class="monogram">SB</span>
+          <svg class="avatar" viewBox="0 0 300 380" aria-label="Illustration of a developer with glasses holding a laptop" role="img">
+            <defs>
+              <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8d2b2"/><stop offset="1" stop-color="#eab48f"/></linearGradient>
+              <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d3ea"/></linearGradient>
+              <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2c1c"/><stop offset="1" stop-color="#2a170d"/></linearGradient>
+              <linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3f4a"/><stop offset="1" stop-color="#22252c"/></linearGradient>
+              <radialGradient id="shade" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></radialGradient>
+            </defs>
+
+            <g class="av-body">
+              <!-- hoodie -->
+              <path d="M38 380 C42 305 78 262 150 258 C222 262 258 305 262 380 Z" fill="url(#hoodie)"/>
+              <path d="M38 380 C42 305 78 262 150 258 C222 262 258 305 262 380 Z" fill="url(#shade)"/>
+              <!-- hood collar -->
+              <path d="M98 268 C112 300 188 300 202 268 C190 262 172 258 150 258 C128 258 110 262 98 268 Z" fill="#e4def2"/>
+              <!-- t-shirt -->
+              <path d="M122 272 C130 300 170 300 178 272 L172 380 H128 Z" fill="#5fbf8f"/>
+              <path d="M122 272 C130 296 170 296 178 272" fill="none" stroke="#4aa478" stroke-width="3"/>
+              <!-- backpack straps -->
+              <path d="M84 290 C94 320 98 350 96 380 H118 C118 345 112 310 104 282 Z" fill="#2bb3c8"/>
+              <path d="M216 290 C206 320 202 350 204 380 H182 C182 345 188 310 196 282 Z" fill="#2bb3c8"/>
+              <rect x="98" y="330" width="16" height="10" rx="2" fill="#f5c542"/>
+              <rect x="186" y="330" width="16" height="10" rx="2" fill="#f5c542"/>
+              <!-- hoodie strings -->
+              <path d="M136 288 V318" stroke="#bdb5d6" stroke-width="3" stroke-linecap="round"/>
+              <path d="M164 288 V318" stroke="#bdb5d6" stroke-width="3" stroke-linecap="round"/>
+            </g>
+
+            <!-- neck -->
+            <path d="M134 222 H166 V262 C158 270 142 270 134 262 Z" fill="#e3a982"/>
+
+            <g class="av-head">
+              <!-- ears -->
+              <ellipse cx="96" cy="178" rx="11" ry="16" fill="#eab48f"/>
+              <ellipse cx="204" cy="178" rx="11" ry="16" fill="#eab48f"/>
+              <!-- face -->
+              <path d="M98 160 C98 112 122 92 150 92 C178 92 202 112 202 160 C202 206 180 236 150 236 C120 236 98 206 98 160 Z" fill="url(#skin)"/>
+              <!-- hair -->
+              <path d="M94 160 C88 118 104 82 132 74 C128 64 140 56 152 64 C160 52 178 56 180 68 C196 64 210 80 204 96 C216 108 212 136 206 156 C200 136 194 124 184 116 C176 126 160 128 146 122 C136 132 118 130 112 120 C104 130 100 144 94 160 Z" fill="url(#hair)"/>
+              <path d="M132 74 C138 84 150 86 160 80 M170 70 C178 78 190 82 198 80" stroke="#5e3a26" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <!-- eyebrows -->
+              <path d="M114 148 C122 142 134 142 140 146" stroke="#2a170d" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M160 146 C166 142 178 142 186 148" stroke="#2a170d" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <!-- eyes -->
+              <g class="av-eyes">
+                <ellipse cx="127" cy="166" rx="5.5" ry="6.5" fill="#1d1f20"/>
+                <ellipse cx="173" cy="166" rx="5.5" ry="6.5" fill="#1d1f20"/>
+                <circle cx="129" cy="164" r="1.8" fill="#fff"/>
+                <circle cx="175" cy="164" r="1.8" fill="#fff"/>
+              </g>
+              <!-- glasses -->
+              <rect x="108" y="150" width="38" height="31" rx="11" fill="rgba(255,255,255,.12)" stroke="#1d1f20" stroke-width="4.5"/>
+              <rect x="154" y="150" width="38" height="31" rx="11" fill="rgba(255,255,255,.12)" stroke="#1d1f20" stroke-width="4.5"/>
+              <path d="M146 162 C148 158 152 158 154 162" stroke="#1d1f20" stroke-width="4" fill="none"/>
+              <path d="M108 160 L98 156 M192 160 L202 156" stroke="#1d1f20" stroke-width="4" stroke-linecap="round"/>
+              <!-- nose, cheeks, smile -->
+              <path d="M150 176 C147 188 146 192 152 194" stroke="#d29672" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <ellipse cx="116" cy="196" rx="9" ry="5" fill="#f19c8c" opacity=".45"/>
+              <ellipse cx="184" cy="196" rx="9" ry="5" fill="#f19c8c" opacity=".45"/>
+              <path d="M132 206 C142 218 160 218 170 206" stroke="#9c4a3a" stroke-width="4" fill="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- laptop held in front -->
+            <g class="av-laptop">
+              <rect x="92" y="300" width="118" height="80" rx="9" fill="url(#laptop)" transform="rotate(-6 151 340)"/>
+              <g transform="rotate(-6 151 340)">
+                <circle cx="151" cy="338" r="17" fill="#5c45fd" opacity=".25"/>
+                <text x="151" y="344" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" fill="#b8aaff">&lt;/&gt;</text>
+              </g>
+              <!-- hands -->
+              <ellipse cx="92" cy="338" rx="14" ry="17" fill="#eab48f"/>
+              <ellipse cx="210" cy="326" rx="14" ry="17" fill="#eab48f"/>
+              <path d="M84 330 h10 M84 338 h11 M85 346 h9" stroke="#d29672" stroke-width="2" stroke-linecap="round"/>
+              <path d="M217 318 h-10 M217 326 h-11 M216 334 h-9" stroke="#d29672" stroke-width="2" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <span class="chip c1" style="--d:1.5s">Python</span>
+          <span class="chip c2" style="--d:1.65s">React</span>
+          <span class="chip c3" style="--d:1.8s">Snowflake</span>
+          <span class="chip c4" style="--d:1.95s">Flask</span>
+          <span class="chip c5" style="--d:2.1s">MongoDB</span>
+        </div>
+      </div>
+
+      <a class="btn-gradient" href="assets/S_Balaji_Resume.pdf" download>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+        Download CV
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <h2 class="title reveal">About Me</h2>
+      <p class="lead reveal">
+        Hi! I'm <strong>Balaji</strong>, an <strong>Associate Software Engineer at HiView AI Technologies LLP</strong>
+        and an MCA graduate from Ayya Nadar Janaki Ammal College, Sivakasi. I work on product
+        <strong>demand forecasting</strong>, an <strong>AI assistant</strong> that brings forecast information to users,
+        and the <strong>Snowflake</strong> cloud data platform. Alongside that, I build full-stack applications with
+        Python and the MERN stack. I enjoy problem-solving and keep growing my technical skills while adding value
+        to the teams I work with.
+      </p>
+
+      <div class="stats reveal">
+        <div class="stat"><span class="num">1+</span><span>Year at HiView AI</span></div>
+        <div class="stat"><span class="num">5</span><span>Projects built</span></div>
+        <div class="stat"><span class="num">8.41</span><span>MCA CGPA</span></div>
+        <div class="stat"><span class="num">3</span><span>Internships</span></div>
+      </div>
+
+      <h2 class="title gradient-text reveal" style="margin-top:4rem">Skills</h2>
+      <div class="skills">
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Programming Languages</div>
+          <div class="tags"><span>Python</span><span>Java</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Web Technologies</div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ReactJS</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Backend Frameworks</div>
+          <div class="tags"><span>ExpressJS</span><span>Flask</span><span>Spring Boot</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Databases</div>
+          <div class="tags"><span>Snowflake</span><span>MySQL</span><span>MongoDB</span><span>Google Firebase</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Key Areas</div>
+          <div class="tags"><span>Demand Forecasting</span><span>AI Assistant</span><span>Snowflake</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-head"><span class="dot"></span>Languages</div>
+          <div class="tags"><span>Tamil</span><span>English</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <h2 class="title center reveal">Experience</h2>
+      <p class="sub center reveal">Where I've worked and what I've learned along the way.</p>
+
+      <div class="timeline">
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card featured">
+            <div class="t-top">
+              <h3>HiView AI Technologies LLP</h3>
+              <span class="badge">Current</span>
+            </div>
+            <div class="roles">
+              <div><strong>Associate Software Engineer</strong><span>June 2026 – Dec 2026</span></div>
+              <div><strong>Software Developer Intern</strong><span>Dec 2025 – May 2026</span></div>
+            </div>
+            <ul>
+              <li>Worked on a demand forecasting solution to estimate future demand and support planning.</li>
+              <li>Worked with historical data for demand forecasting.</li>
+              <li>Contributed to an AI assistant that helps users access forecast information.</li>
+              <li>Learned the Snowflake cloud data platform and used it for storing and querying data.</li>
+            </ul>
+            <div class="tags small"><span>Demand Forecasting</span><span>AI Assistant</span><span>Snowflake</span></div>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card">
+            <h3>MERN Stack Development <em>· Internship</em></h3>
+            <p class="meta">Phoenix Softech, Madurai · May 2025</p>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card">
+            <h3>Web Development <em>· Internship</em></h3>
+            <p class="meta">Baboolsoft, Sivakasi · May – June 2023</p>
+            <p class="meta">Held at Ayya Nadar Janaki Ammal College</p>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="title center reveal" style="margin-top:5rem">Education</h2>
+      <div class="edu">
+        <div class="edu-card reveal">
+          <span class="edu-year">2024 – 2026</span>
+          <h3>Master of Computer Application</h3>
+          <p>Ayya Nadar Janaki Ammal College, Sivakasi</p>
+          <div class="cgpa">CGPA <strong>8.41</strong></div>
+        </div>
+        <div class="edu-card reveal">
+          <span class="edu-year">2021 – 2024</span>
+          <h3>Bachelor of Computer Application</h3>
+          <p>Ayya Nadar Janaki Ammal College, Sivakasi</p>
+          <div class="cgpa">CGPA <strong>8.02</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Works ===== -->
+    <section id="works" class="section">
+      <h2 class="title center reveal">Works</h2>
+      <p class="sub center reveal">
+        Projects that span frontend, backend and machine learning: from real-time chat to AI-powered management systems.
+      </p>
+
+      <div class="works">
+        <article class="work reveal">
+          <div class="work-art g1"><span class="big">BOOK<br>STORE</span><span class="pill">AI Assistant</span></div>
+          <div class="work-body">
+            <h3>Book Store Management System with AI Assistant</h3>
+            <p>Full-stack book store management system built with MongoDB, Express, React and Node.js, with an AI assistant powered by a Flask API.</p>
+            <div class="tags small"><span>MERN</span><span>Flask API</span><span>AI</span></div>
+            <p class="cat">Category : Frontend &amp; Backend</p>
+            <a class="live" href="https://book-store-frontend-7vz4.onrender.com/" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </article>
+
+        <article class="work reveal">
+          <div class="work-art g2"><span class="big">CHAT<br>APP</span><span class="pill">Realtime</span></div>
+          <div class="work-body">
+            <h3>Chatting Application with MERN Stack</h3>
+            <p>Full-stack chat application built with MongoDB, Express, React and Node.js that lets users communicate online.</p>
+            <div class="tags small"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+            <p class="cat">Category : Frontend &amp; Backend</p>
+            <a class="live" href="https://chatting-application-5cmw.onrender.com" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </article>
+
+        <article class="work reveal">
+          <div class="work-art g3"><span class="big">HELMET<br>DETECT</span><span class="pill">YOLOv5</span></div>
+          <div class="work-body">
+            <h3>ML Model to Detect Helmets in Construction Sites</h3>
+            <p>HTML and CSS on the front end, Python and Flask on the back end, with a YOLOv5 object-detection model.</p>
+            <div class="tags small"><span>Python</span><span>Flask</span><span>YOLOv5</span></div>
+            <p class="cat">Category : Machine Learning &amp; Backend</p>
+          </div>
+        </article>
+
+        <article class="work reveal">
+          <div class="work-art g4"><span class="big">BLOG<br>APP</span><span class="pill">CRUD</span></div>
+          <div class="work-body">
+            <h3>Personal Blog Application with MERN Stack</h3>
+            <p>Full-stack blog platform built with MongoDB, Express, React and Node.js that lets users create, edit and delete posts.</p>
+            <div class="tags small"><span>MERN</span><span>REST</span></div>
+            <p class="cat">Category : Frontend &amp; Backend</p>
+          </div>
+        </article>
+
+        <article class="work reveal">
+          <div class="work-art g5"><span class="big">BUILD<br>CONSTRUCT</span><span class="pill">Firebase</span></div>
+          <div class="work-body">
+            <h3>Website for Building Construction</h3>
+            <p>Built with HTML, CSS, Bootstrap and JavaScript, using Firebase as the database.</p>
+            <div class="tags small"><span>Bootstrap</span><span>JavaScript</span><span>Firebase</span></div>
+            <p class="cat">Category : Frontend</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section contact">
+      <h2 class="title center tilt reveal">Get In To Touch !</h2>
+      <p class="sub center reveal">Open to opportunities, collaborations and a good tech conversation.</p>
+      <div class="contact-grid">
+        <a class="c-card reveal" href="mailto:balajihari0345@gmail.com">
+          <svg viewBox="0 0 24 24" width="34" height="34"><path fill="#EA4335" d="M2 6.5V18a2 2 0 0 0 2 2h2V9.8l6 4.5 6-4.5V20h2a2 2 0 0 0 2-2V6.5a2.5 2.5 0 0 0-4-2L12 9 6 4.5a2.5 2.5 0 0 0-4 2Z"/></svg>
+          <div><strong>Gmail</strong><span>balajihari0345@gmail.com</span></div>
+        </a>
+        <a class="c-card reveal" href="https://wa.me/918148502426" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="34" height="34"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.4-.7a11.6 11.6 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3s.8-2.2 1-2.5a1.1 1.1 0 0 1 .8-.4h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8.3 8.3 0 0 0 1.5 1.9 7.4 7.4 0 0 0 2.2 1.3c.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3a2.6 2.6 0 0 1-.2 1.5Z"/></svg>
+          <div><strong>WhatsApp</strong><span>+91 81485 02426</span></div>
+        </a>
+        <a class="c-card reveal" href="https://linkedin.com/in/balaji-s-a36324268" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="34" height="34"><path fill="#0A66C2" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          <div><strong>LinkedIn</strong><span>balaji-s-a36324268</span></div>
+        </a>
+        <a class="c-card reveal" href="https://github.com/Balaji0087" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="#1d1f20"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          <div><strong>GitHub</strong><span>Balaji0087</span></div>
+        </a>
+      </div>
+      <footer class="footer">© <span id="year"></span> S. Balaji · Built with HTML, CSS &amp; JavaScript</footer>
+    </section>
+  </main>
+
+  <!-- ===== Bottom dock nav (like reference) ===== -->
+  <nav class="dock" aria-label="Section navigation">
+    <a href="#home" data-sec="home" title="Home">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span>
+    </a>
+    <a href="#about" data-sec="about" title="About">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>About</span>
+    </a>
+    <a href="#experience" data-sec="experience" title="Experience">
+      <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Experience</span>
+    </a>
+    <a href="#works" data-sec="works" title="Works">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M8 9l-2 2 2 2M16 9l2 2-2 2"/></svg><span>Works</span>
+    </a>
+    <a href="#contact" data-sec="contact" title="Contact">
+      <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M8 17a4 4 0 0 1 8 0"/></svg><span>Contact</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
