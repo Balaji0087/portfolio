@@ -66,6 +66,7 @@ export default function Hero() {
           <span className="chip c3" style={{ "--d": "1.8s" }}>Snowflake</span>
           <span className="chip c4" style={{ "--d": "1.95s" }}>Flask</span>
           <span className="chip c5" style={{ "--d": "2.1s" }}>MongoDB</span>
+<span className="chip c6" style={{ "--d": "2.1s" }}>java</span>
         </div>
       </div>
 
